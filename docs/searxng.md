@@ -26,11 +26,13 @@ engines:
     disabled: true            # often ignores query terms
   - name: startpage
     disabled: false
+    inactive: false           # SearXNG ships it inactive: without this line it is not loaded at all
   - name: mojeek
     disabled: false
+    inactive: false
 ```
 
-Keep `secret_key` out of version control. The engine choices are a starting point: if an engine starts returning junk, disable it here and restart. DuckDuckGo often answers with a CAPTCHA; omnipoll then lists it under `engines_unresponsive` without marking the search degraded.
+Keep `secret_key` out of version control. To see which engines actually loaded, read `http://127.0.0.1:8888/config` (each engine has `enabled` and `categories`). The engine choices are a starting point: if an engine starts returning junk, disable it here and restart. DuckDuckGo often answers with a CAPTCHA; omnipoll then lists it under `engines_unresponsive` without marking the search degraded.
 
 ## Option A: Docker
 

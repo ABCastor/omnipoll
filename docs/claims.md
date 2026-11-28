@@ -26,3 +26,4 @@ Last checked against version 0.1.0.
 | 18 | Parallel returns about ten results regardless of `-n` | README | Live: 10 results from Parallel with `-n 2` and `-n 3` | Holds |
 | 19 | Without a SearXNG instance, normal searches run on Exa and Parallel and private searches fail | README | Tests: unreachable SearXNG is a failed backend; private with SearXNG failed is `failed` | Holds |
 | 20 | One tool, `web_search`, over stdio; `omnipoll mcp --http` for loopback HTTP | README, tool | Live: `mcporter list` shows one tool on the HTTP server and on the stdio server. Test: one tool whose description states the contract | Holds |
+| 21 | The settings in `docs/searxng.md` give a working local SearXNG | README (links it) | Live: the same engine block on a local instance loads Startpage and Mojeek (`/config` lists them enabled) and `omnipoll --private` returns `full` with 19 results while DuckDuckGo and Google CSE refuse | Holds |
