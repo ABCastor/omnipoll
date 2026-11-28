@@ -1,4 +1,4 @@
-<h1><img src="docs/assets/omnipoll-header.svg" width="91" height="72" align="absmiddle" alt=""> <img src="docs/assets/omnipoll-title.svg" width="161" align="absmiddle" alt="OmniPoll"></h1>
+<h1><img src="https://raw.githubusercontent.com/ABCastor/omnipoll/main/docs/assets/omnipoll-header.svg" width="91" height="72" align="absmiddle" alt=""> <img src="https://raw.githubusercontent.com/ABCastor/omnipoll/main/docs/assets/omnipoll-title.svg" width="161" align="absmiddle" alt="OmniPoll"></h1>
 
 <!-- TODO(film): the launch film goes here as docs/assets/omnipoll-film.mp4 with its poster, once it is delivered. -->
 
@@ -95,7 +95,7 @@ The results are real, but they come from two engines instead of three, and the a
 }
 ```
 
-An engine that answered with nothing is `ok` with `result_count: 0`, which means nothing was found. A `failed` engine found nothing you can rely on. When no engine answers, `search_coverage` is `failed` and the command exits with status 1, so a script cannot mistake an outage for an empty result. Every field is described in [docs/contract.md](docs/contract.md).
+An engine that answered with nothing is `ok` with `result_count: 0`, which means nothing was found. A `failed` engine found nothing you can rely on. When no engine answers, `search_coverage` is `failed` and the command exits with status 1, so a script cannot mistake an outage for an empty result. Every field is described in [docs/contract.md](https://github.com/ABCastor/omnipoll/blob/main/docs/contract.md).
 
 ## Private searches
 
@@ -113,7 +113,7 @@ omnipoll 'a question about my own health' --private
 
 Every request carries an `omnipoll/<version>` User-Agent. Without `--private`, the query goes to all three. Keys, when set, are sent as headers and never printed, logged or returned.
 
-OmniPoll needs a SearXNG instance with its JSON format enabled, at `http://127.0.0.1:8888` unless `OMNIPOLL_SEARXNG_URL` says otherwise. [docs/searxng.md](docs/searxng.md) sets one up with Docker or from source in a few minutes. Without one, normal searches still run on Exa and Parallel and report SearXNG as failed; private searches fail.
+OmniPoll needs a SearXNG instance with its JSON format enabled, at `http://127.0.0.1:8888` unless `OMNIPOLL_SEARXNG_URL` says otherwise. [docs/searxng.md](https://github.com/ABCastor/omnipoll/blob/main/docs/searxng.md) sets one up with Docker or from source in a few minutes. Without one, normal searches still run on Exa and Parallel and report SearXNG as failed; private searches fail.
 
 ## Reading the results with OmniRead
 
@@ -134,10 +134,10 @@ Each read result carries OmniRead's verdict (`complete`, `incomplete`, `unknown`
 - **Each engine sets its own result count.** `-n` caps what OmniPoll returns and what it asks Exa for; Parallel returns about ten results per query regardless, and fusion ranks each engine on its own top `-n`.
 - **The HTTP server has no authentication**, which is why it refuses to bind anything except a loopback address.
 
-Every claim in this README and in the MCP tool's description is tied to a check in [docs/claims.md](docs/claims.md).
+Every claim in this README and in the MCP tool's description is tied to a check in [docs/claims.md](https://github.com/ABCastor/omnipoll/blob/main/docs/claims.md).
 
 ## License
 
 [Apache-2.0](LICENSE).
 
-<p><a href="https://abcastor.com"><img src="docs/castor-footer.svg" width="350" alt="Chip, the Castor beaver, Castor, we give a dam"></a></p>
+<p><a href="https://abcastor.com"><img src="https://raw.githubusercontent.com/ABCastor/omnipoll/main/docs/castor-footer.svg" width="350" alt="Chip, the Castor beaver, Castor, we give a dam"></a></p>
