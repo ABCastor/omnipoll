@@ -1,0 +1,14 @@
+{
+ "query": "x",
+ "results": [],
+ "unresponsive_engines": [
+  [
+   "duckduckgo",
+   "CAPTCHA"
+  ],
+  [
+   "google cse",
+   "timeout"
+  ]
+ ]
+}

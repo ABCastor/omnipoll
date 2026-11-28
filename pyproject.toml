@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omnipoll"
+version = "0.1.0"
+description = "Web search for AI agents that polls several engines at once and reports which of them answered."
+readme = "README.md"
+requires-python = ">=3.13"
+license = "Apache-2.0"
+authors = [{ name = "Castor" }]
+keywords = ["mcp", "mcp-server", "web-search", "searxng", "ai-agents", "metasearch"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+]
+dependencies = ["mcp>=1.0,<2"] # MIT, official Model Context Protocol Python SDK
+
+[project.urls]
+Homepage = "https://github.com/ABCastor/omnipoll"
+Source = "https://github.com/ABCastor/omnipoll"
+Issues = "https://github.com/ABCastor/omnipoll/issues"
+
+[project.scripts]
+omnipoll = "omnipoll.cli:main"
+omnipoll-mcp = "omnipoll.mcp_server:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.12", "build>=1.2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "PIE", "RUF100"]

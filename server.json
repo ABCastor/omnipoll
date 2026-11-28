@@ -1,0 +1,52 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ABCastor/omnipoll",
+  "title": "OmniPoll",
+  "description": "Web search that polls SearXNG, Exa and Parallel at once and reports which engines answered.",
+  "repository": {
+    "url": "https://github.com/ABCastor/omnipoll",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/ABCastor/omnipoll",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "omnipoll",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "OMNIPOLL_SEARXNG_URL",
+          "description": "Address of your SearXNG instance with the JSON format enabled (default http://127.0.0.1:8888)",
+          "isRequired": false,
+          "format": "string"
+        },
+        {
+          "name": "EXA_API_KEY",
+          "description": "Optional Exa API key; without it the keyless endpoint is used",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "PARALLEL_API_KEY",
+          "description": "Optional Parallel API key; without it the keyless endpoint is used",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

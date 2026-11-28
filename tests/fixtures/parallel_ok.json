@@ -1,0 +1,13 @@
+{
+ "jsonrpc": "2.0",
+ "id": 1,
+ "result": {
+  "content": [
+   {
+    "text": "{\"search_id\": \"search_894fecfe0a6958fc816315802df50d97\", \"results\": [{\"url\": \"https://hermes-agent.nousresearch.com/docs\", \"title\": \"Hermes Agent Docs (Official) | Nous Research\", \"publish_date\": null, \"excerpts\": [\"* [](hermes-agent.nousresearch.com/docs/)\\n\\n# Hermes Agent\\n\\nThe self-improving AI agent built by [Nous Research](nousresearch.com/) . The only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, and builds a deepening model of who you are across sessions.\\n\\n[Get Started →](hermes-agent.nousresearch.com/docs/getting-started/installation) [Explore Bot Mode](hermes-agent.nousresearch.com/docs/user-guide/bot-mode) [Download Desktop](hermes-agent.nousresearch.com/) [View on GitHub](github.com/NousResearch/hermes-agent)\"]}, {\"url\": \"https://devaireviews.com/blog/hermes-agent-self-improving-loop-explained\", \"title\": \"Hermes Agent: what 'self-improving' actually means\", \"publish_date\": \"2026-08-23\", \"excerpts\": [\"DevAI Reviews\\nHome Comparisons Reviews Guides Tools About\\nEditorial graphic titled 'Hermes Agent: what self-improving actually means' with three fact chips (memory nudge every 10 turns to MEMORY.md and USER.md, about 30K tokens per background-review event per a code comment, curator every 7 days pruning agent-written skills) and a status pill: all three are on by default and can be turned down in config\\nGuides · Aug 23, 2026 · 8 min read\\n\\n...\\n\\nIt runs commands through one of seven terminal backends: local, Docker, SSH, Singularity, Modal, Daytona or Vercel Sandbox. There’s a cron scheduler, MC\"]}, {\"url\": \"https://inferloop.dev/hermes-agent/learning-loop\", \"title\": \"学习闭环:Agent 如何\\\"知道自己进步了 · Hermes Agent 实战\", \"publish_date\": \"2026-10-27\", \"excerpts\": [\"❯_ inferloop\\nAI 发音速查 LLM Infra Agent 工程 Claude 生态 Harness 基建 关于\\nCTRL K\\nA a\\n本章目录 0%\\n* 6.1 成功信号从哪来:三个正交的来源\\n* 三个信号组合的原则\\n* 6.2 技能迭代的触发条件\\n* 6.3 离线反思 vs 在线更新:延迟和稳定性的权衡\\n* 6.4 对比:Voyager 和 Generative Agents 的学习机制\\n* 6.5 学习循环的可观测性:没有监控的自学习就是技术债务\\n* 6.6 学习循环的五个常见失败模式\\n* 6.7 实践:观察一次完整的学习循环\\n回到顶部\\n06 学习闭环:Agent 如何\\\"知道自己进步了 本页0%\\n\\n第 6 章 学习闭环:Agent 如何”知道自己进步了”\\n\\n前两章分别讲了”Agent 记什么”(记忆)和”Agent 会做什么”(技能)。但一个问题还没回答: Agent 怎么知道自己做得好不好?没有这个信号,记什么、做什么都是盲目的 。\\n这一章讲”学习闭环”:从成功和失败中产生信号,把信号转化成对记忆和技能的修改,监控这个修改的效果,必要时回滚。这个闭环听起来像 ML 里的”训练”,但它和 ML 训练有一个本质区别 —— 它不改模型权重,只改 Agent 外部的文件(memory、skills) 。这个区别决定了整套机制的工程约束和可能性。\\n\\n6.1 成功信号从哪\"]}], \"warnings\": null, \"metadata\": null}",
+    "type": "text"
+   }
+  ],
+  "isError": false
+ }
+}

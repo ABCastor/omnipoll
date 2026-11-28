@@ -1,0 +1,83 @@
+{
+ "query": "hermes agent learning loop",
+ "results": [
+  {
+   "url": "https://hermes-agent.ai/features/learning-loop",
+   "title": "Learning Loop — Self-Improving AI Skills - Hermes Agent",
+   "content": "Hermes' learning loop turns repeated work into reusable skills: it observes multi-step tasks, creates a skill after you've done something a few times, and ...",
+   "engines": [
+    "google cse"
+   ],
+   "publishedDate": null
+  },
+  {
+   "url": "https://hermes-agent.nousresearch.com/docs/?utm_source=newsletter&utm_medium=email&srsltid=AfmBOoq_x",
+   "title": "Hermes Agent Docs (Official) - Nous Research",
+   "content": "The self-improving AI agent built by Nous Research. The only agent with a built-in learning loop — it creates skills from experience, improves them during use, ...",
+   "engines": [
+    "google cse"
+   ],
+   "publishedDate": null
+  },
+  {
+   "url": "http:///hermes-agent.ai/broken",
+   "title": "Broken URL from an engine",
+   "content": "x",
+   "engines": [
+    "google cse"
+   ],
+   "publishedDate": null
+  },
+  {
+   "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/agent-loop",
+   "title": "Agent Loop Internals - Hermes Agent - Nous Research",
+   "content": "Core Responsibilities​ · Assembling the effective system prompt and tool schemas via prompt_builder.py · Selecting the correct provider/API mode (chat_completions ...",
+   "engines": [
+    "google cse"
+   ],
+   "publishedDate": null
+  },
+  {
+   "url": "https://www.reddit.com/r/hermesagent/comments/1v92h08/how_hermes_agent_learns_inside_the_learning_loop/",
+   "title": "How Hermes Agent Learns – inside the learning loop [witcheer on X]",
+   "content": "28 lug 2026 ... A memory nudge every 10 user turns (`memory.nudge_interval`) and a skill-creation nudge every 15 tool-calling iterations (`skills.",
+   "engines": [
+    "google cse"
+   ],
+   "publishedDate": null
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=RzwOUvAnLTc",
+   "title": "Hermes Agent Self-Learning Loop: What Actually Works ... - YouTube",
+   "content": "19 mag 2026 ... The Hermes self-learning loop is the single most talked about feature in AI agents right now. It is also the most misunderstood.",
+   "engines": [
+    "google cse"
+   ],
+   "publishedDate": null
+  },
+  {
+   "url": "https://thepromptbench.com/self-hosted-agents/the-learning-agent-pattern-explained/",
+   "title": "The Learning Agent Pattern, Explained | The Prompt Bench",
+   "content": "28 mag 2026 ... How Hermes Agent Actually Works: The architecture of Nous Research's Hermes Agent: the self-improving learning loop, the autonomous skill ...",
+   "engines": [
+    "google cse"
+   ],
+   "publishedDate": null
+  },
+  {
+   "url": "http://www.reddit.com/r/hermesagent/comments/abc123/learning_loop/?tl=de",
+   "title": "Reddit thread",
+   "content": "thread",
+   "engines": [
+    "google cse"
+   ],
+   "publishedDate": null
+  }
+ ],
+ "unresponsive_engines": [
+  [
+   "duckduckgo",
+   "CAPTCHA"
+  ]
+ ]
+}
